@@ -69,8 +69,8 @@ def notification_handler(sender, data):
                 click_count = 1
 
                 # Option 2: just click
-                mouse.click(Button.left, 1)
-                click_count = 0
+                # mouse.click(Button.left, 1)
+                # click_count = 0
 
     # If a swipe gesture is detected, move to next selection (tab)
     elif command == "SWIPE":
